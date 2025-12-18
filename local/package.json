@@ -1,0 +1,22 @@
+{
+  "name": "musicwawwww-local",
+  "version": "1.0.0",
+  "description": "Локальная версия WWmusic с SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^5.1.7",
+    "multer": "^2.0.2",
+    "bcrypt": "^5.1.1"
+  }
+}
+
+
